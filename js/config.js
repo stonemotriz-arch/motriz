@@ -1,5 +1,5 @@
 /* =========================================================
-   CONFIGURAÇÃO DA LP – MOV.E (versão 1)
+   CONFIGURAÇÃO DA LP – ELETRIC BRASIL (versão 1)
    Esta config vale SÓ para a versão 1 (as versões 2 e 3 usam shared/js/config.js).
    Campo vazio ("") aparece no site como PENDENTE (amarelo).
    ========================================================= */
@@ -16,16 +16,16 @@ window.MOVE_CONFIG = {
   // Mensagens que já vão escritas quando a pessoa abre o WhatsApp.
   // {cor} e {economia} são trocados automaticamente.
   mensagens: {
-    padrao:    "Olá! Vi a Vespa Elétrica no site da Mov.e e quero saber mais.",
-    cor:       "Olá! Vi a Vespa Elétrica no site da Mov.e e tenho interesse na cor {cor}. Pode me passar mais informações?",
-    economia:  "Olá! Fiz a simulação no site da Mov.e e vi que posso economizar cerca de {economia} por mês com a Vespa Elétrica. Quero saber mais!",
+    padrao:    "Olá! Vi a Vespa Elétrica no site da Eletric Brasil e quero saber mais.",
+    cor:       "Olá! Vi a Vespa Elétrica no site da Eletric Brasil e tenho interesse na cor {cor}. Pode me passar mais informações?",
+    economia:  "Olá! Fiz a simulação no site da Eletric Brasil e vi que posso economizar cerca de {economia} por mês com a Vespa Elétrica. Quero saber mais!",
     pagamento: "Olá! Quero saber as condições de pagamento da Vespa Elétrica.",
     entrega:   "Olá! Quero saber se vocês entregam a Vespa Elétrica na minha cidade.",
     duvida:    "Olá! Tenho uma dúvida sobre a Vespa Elétrica:"
   },
 
   empresa: {
-    nome: "Mov.e",
+    nome: "Eletric Brasil",
     razaoSocial: "",
     cnpj: "",
     endereco: "Itu – SP"

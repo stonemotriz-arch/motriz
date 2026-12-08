@@ -1,5 +1,5 @@
 /* =========================================================
-   MOV.E (versão 1) – interações e animações
+   ELETRIC BRASIL (versão 1) – interações e animações
    ========================================================= */
 (function () {
   "use strict";
@@ -44,7 +44,7 @@
     const a = e.target.closest("[data-wa]");
     if (!a) return;
     a.href = waUrl(a.dataset.wa);
-    if (!cfg.whatsapp) console.warn("[Mov.e] Número de WhatsApp ainda não configurado em js/config.js");
+    if (!cfg.whatsapp) console.warn("[Eletric Brasil] Número de WhatsApp ainda não configurado em js/config.js");
     if (window.fbq) {
       window.fbq("track", "Contact", { content_name: a.dataset.wa });
       window.fbq("track", "Lead", { content_name: "Vespa Elétrica", value: cfg.precoAVista || 15500, currency: "BRL" });

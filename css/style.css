@@ -1,5 +1,5 @@
 /* =========================================================
-   MOVE BRASIL – Vespa Elétrica
+   ELETRIC BRASIL – Vespa Elétrica
    ========================================================= */
 :root {
   --bg: #FFFFFF;
@@ -821,11 +821,11 @@ input[type="range"]::-moz-range-thumb { width: 20px; height: 20px; border-radius
 }
 
 /* =========================================================
-   ATUALIZAÇÃO NOV/2026 – Mov.e, parcelas, fotos novas
+   ATUALIZAÇÃO NOV/2026 – Eletric Brasil, parcelas, fotos novas
    ========================================================= */
-/* logo Mov.e */
+/* logo Eletric Brasil */
 .logo__text { display: grid; line-height: 1; letter-spacing: -.02em; }
-.logo__text > span { font-weight: 700; font-size: 1.28rem; }
+.logo__text > span { font-weight: 700; white-space: nowrap; font-size: 1.28rem; }
 .logo__text b { color: var(--green-txt); font-weight: 800; }
 .logo__text small { font-family: var(--body); font-size: .6rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-top: 4px; }
 .logo--light .logo__text small { color: #8EA093; }
